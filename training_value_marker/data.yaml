@@ -1,0 +1,8 @@
+train: /mnt/bigOne/thesis-project/training_value_marker/dataset/train
+val: /mnt/bigOne/thesis-project/training_value_marker/dataset/val
+
+nc: 2
+names: [
+  "current_marker",
+  "voltage_marker"
+]

@@ -1,0 +1,14 @@
+.idea
+.venv
+
+training/dataset
+training/models
+training/runs
+
+training_value_marker/dataset
+training_value_marker/models
+training_value_marker/runs
+
+runs
+
+settings.txt

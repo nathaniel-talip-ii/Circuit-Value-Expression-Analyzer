@@ -1,0 +1,14 @@
+train: /mnt/bigOne/thesis-project/training/dataset/obb/train
+val: /mnt/bigOne/thesis-project/training/dataset/obb/val
+
+nc: 8
+names: [
+  "battery",
+  "capacitor_polarized",
+  "dependent_current",
+  "dependent_voltage",
+  "independent_current",
+  "independent_voltage",
+  "inductor",
+  "resistor"
+]
