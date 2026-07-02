@@ -1,5 +1,7 @@
 .idea
 .venv
+__pycache__/
+*.py[cod]
 
 training/dataset
 training/models
